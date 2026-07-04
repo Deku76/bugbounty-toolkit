@@ -1,0 +1,19 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Safety net: if install.sh is ever run with --src-dir/--claude-dir pointed
+# at this repo during local testing, don't let cloned repos or manifests
+# get committed by accident.
+.bugbounty-toolkit/
+claude-bug-bounty/
+Claude-BugHunter/
+ponytail/
+Nuclei-AI-Prompts/
