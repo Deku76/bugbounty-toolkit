@@ -1,4 +1,4 @@
-# bugbounty-toolkit
+# BugBounty-Toolkit
 
 One-command setup for a full bug-bounty recon/hunt workflow in [Claude
 Code](https://claude.com/claude-code). Wires together several open-source
